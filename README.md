@@ -6,9 +6,18 @@
 
 ---
 
-<table>
+<table width="100%">
 <tr>
-<td width="30%" valign="top">
+<td width="28%"></td>
+<td colspan="3" valign="top">
+
+<h2>02 / THE GARAGE</h2>
+<sub>Ten public projects. Three engineering bays. Built to investigate, not just decorate a portfolio.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="28%" valign="top">
 
 <h2>01 / DRIVER PROFILE</h2>
 
@@ -19,104 +28,50 @@ I build research-driven software: collecting and validating data, modelling syst
 <blockquote>Fast is good. Controlled is better. Validated is everything.</blockquote>
 
 </td>
-<td width="70%" valign="top">
-
-<h2>02 / THE GARAGE</h2>
-<sub>Ten public projects. Three engineering bays. Built to investigate, not just decorate a portfolio.</sub>
-
-<table>
-<tr>
-<td width="33%" valign="top">
+<td width="24%" valign="top">
 
 <h3>🏁 RACE ENGINEERING</h3>
 
-**[F1 Race Strategy Analysis](https://github.com/HarshSinha-Labs/f1-race-strategy-analysis)**
+**[F1 Race Strategy Analysis](https://github.com/HarshSinha-Labs/f1-race-strategy-analysis)**<br/>
+[↗ Dashboard](https://harshsinha-labs.github.io/f1-race-strategy-analysis/dashboard/)<br/><br/>
 
-Historical lap and tyre-stint analysis, pace modelling and strategy comparison.
+**[F1 Racing Line Optimizer](https://github.com/HarshSinha-Labs/f1-racing-line-optimizer)**<br/>
+[↗ Live explorer](https://harshsinha-labs.github.io/f1-racing-line-optimizer/)<br/><br/>
 
-[↗ Live dashboard](https://harshsinha-labs.github.io/f1-race-strategy-analysis/dashboard/)
+**[F1 Corner Telemetry](https://github.com/HarshSinha-Labs/f1-corner-telemetry-comparison)**<br/>
+[↗ Dashboard](https://harshsinha-labs.github.io/f1-corner-telemetry-comparison/)<br/><br/>
 
-<hr/>
+**[F1 Race Replay](https://github.com/HarshSinha-Labs/f1-race-replay-dashboard)**<br/>
+[↗ Dashboard](https://harshsinha-labs.github.io/f1-race-replay-dashboard/)<br/><br/>
 
-**[F1 Racing Line Optimizer](https://github.com/HarshSinha-Labs/f1-racing-line-optimizer)**
-
-Geometry-based circuit-line optimization with explicit corridor assumptions.
-
-[↗ Live explorer](https://harshsinha-labs.github.io/f1-racing-line-optimizer/)
-
-<hr/>
-
-**[F1 Corner Telemetry](https://github.com/HarshSinha-Labs/f1-corner-telemetry-comparison)**
-
-Distance-aligned speed, throttle and braking comparisons.
-
-[↗ Live dashboard](https://harshsinha-labs.github.io/f1-corner-telemetry-comparison/)
-
-<hr/>
-
-**[F1 Race Replay](https://github.com/HarshSinha-Labs/f1-race-replay-dashboard)**
-
-Interactive reconstruction of race order and tyre-stint context.
-
-[↗ Live dashboard](https://harshsinha-labs.github.io/f1-race-replay-dashboard/)
-
-<hr/>
-
-**[F1 2026 Season Analysis](https://github.com/HarshSinha-Labs/f1-2026-season-analysis)**
-
-Data collection, quality checks, descriptive analysis and forecast backtesting.
-
-[↗ Live dashboard](https://harshsinha-labs.github.io/f1-2026-season-analysis/)
+**[F1 2026 Season Analysis](https://github.com/HarshSinha-Labs/f1-2026-season-analysis)**<br/>
+[↗ Dashboard](https://harshsinha-labs.github.io/f1-2026-season-analysis/)
 
 </td>
-<td width="33%" valign="top">
+<td width="24%" valign="top">
 
 <h3>⚙️ AUTOMOTIVE SYSTEMS</h3>
 
-**[Vehicle State Estimation — EKF](https://github.com/HarshSinha-Labs/vehicle-state-estimation-ekf)**
+**[Vehicle State Estimation — EKF](https://github.com/HarshSinha-Labs/vehicle-state-estimation-ekf)**<br/>
+[↗ Project site](https://harshsinha-labs.github.io/vehicle-state-estimation-ekf/dashboard/)<br/><br/>
 
-Nonlinear filtering for lateral vehicle-state estimation, with simulation and real-data validation work.
+**[Motorsport Video Analysis](https://github.com/HarshSinha-Labs/motorsport-video-analysis)**<br/>
+[↗ Project site](https://harshsinha-labs.github.io/motorsport-video-analysis/dashboard/)<br/><br/>
 
-[↗ Live dashboard](https://harshsinha-labs.github.io/vehicle-state-estimation-ekf/dashboard/)
-
-<hr/>
-
-**[Motorsport Video Analysis](https://github.com/HarshSinha-Labs/motorsport-video-analysis)**
-
-OpenCV feature tracking, camera-motion estimation and optical-flow analysis.
-
-[↗ Live dashboard](https://harshsinha-labs.github.io/motorsport-video-analysis/dashboard/)
-
-<hr/>
-
-**[Bearing Vibration Anomaly Detection](https://github.com/HarshSinha-Labs/bearing-vibration-anomaly-detection)**
-
-Healthy-only anomaly detection evaluated against measured bearing vibration recordings.
-
-[↗ Live dashboard](https://harshsinha-labs.github.io/bearing-vibration-anomaly-detection/dashboard/)
+**[Bearing Vibration Anomaly Detection](https://github.com/HarshSinha-Labs/bearing-vibration-anomaly-detection)**<br/>
+[↗ Project site](https://harshsinha-labs.github.io/bearing-vibration-anomaly-detection/dashboard/)
 
 </td>
-<td width="33%" valign="top">
+<td width="24%" valign="top">
 
 <h3>🧠 COMPUTATIONAL LAB</h3>
 
-**[F1 Podium Prediction Backtest](https://github.com/HarshSinha-Labs/f1-podium-prediction-backtest)**
+**[F1 Podium Prediction Backtest](https://github.com/HarshSinha-Labs/f1-podium-prediction-backtest)**<br/>
+[↗ Dashboard](https://harshsinha-labs.github.io/f1-podium-prediction-backtest/)<br/><br/>
 
-Chronological baseline comparison with leakage controls and holdout evaluation.
+**[F1 Championship What-If Engine](https://github.com/HarshSinha-Labs/f1-championship-what-if-engine)**<br/>
+[↗ Dashboard](https://harshsinha-labs.github.io/f1-championship-what-if-engine/)
 
-[↗ Live dashboard](https://harshsinha-labs.github.io/f1-podium-prediction-backtest/)
-
-<hr/>
-
-**[F1 Championship What-If Engine](https://github.com/HarshSinha-Labs/f1-championship-what-if-engine)**
-
-Deterministic rescore engine for comparing alternative points schedules.
-
-[↗ Live dashboard](https://harshsinha-labs.github.io/f1-championship-what-if-engine/)
-
-</td>
-</tr>
-</table>
 </td>
 </tr>
 </table>
