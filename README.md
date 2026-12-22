@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/HarshSinha-Labs/HarshSinha-Labs/main/assets/night-touge-banner.svg" alt="Harsh Sinha Labs — Night Touge" width="100%" />
-
-<p><strong>THE ART OF LIVING AT THE REDLINE.</strong></p>
-<p><sub>EXPERIMENTAL BY HABIT · EXPLORER BY NATURE · AI BY CHOICE.</sub></p>
-<p><sub>MOTORSPORT ENGINEERING · AUTOMOTIVE SYSTEMS · DATA SCIENCE · SOFTWARE DEVELOPMENT</sub></p>
+<img src="https://raw.githubusercontent.com/HarshSinha-Labs/HarshSinha-Labs/main/assets/redline-profile-banner.jpg" alt="Harsh Sinha Labs — The Art of Living at the Redline" width="100%" />
 
 </div>
 
@@ -26,7 +22,7 @@ I build research-driven software: collecting and validating data, modelling syst
 <td width="70%" valign="top">
 
 <h2>02 / THE GARAGE</h2>
-<sub>Eleven public projects. Three engineering bays. Built to investigate, not just decorate a portfolio.</sub>
+<sub>Ten public projects. Three engineering bays. Built to investigate, not just decorate a portfolio.</sub>
 
 <table>
 <tr>
@@ -104,12 +100,6 @@ Healthy-only anomaly detection evaluated against measured bearing vibration reco
 
 <h3>🧠 COMPUTATIONAL LAB</h3>
 
-**[AI Trading Assistant](https://github.com/HarshSinha-Labs/ai-trading-assistant)**
-
-Risk-first market research MVP with regime detection and probability-based guidance.
-
-<hr/>
-
 **[F1 Podium Prediction Backtest](https://github.com/HarshSinha-Labs/f1-podium-prediction-backtest)**
 
 Chronological baseline comparison with leakage controls and holdout evaluation.
@@ -139,9 +129,11 @@ Deterministic rescore engine for comparing alternative points schedules.
 
 <h2>03 / ENGINEERING SPECS</h2>
 
-**Tools represented in the public project stack**
+**Tools evidenced across the public projects**
 
-<p><img src="https://skillicons.dev/icons?i=python,opencv,sklearn,fastapi,react,nextjs,postgres,git,github&theme=dark" alt="Python, OpenCV, scikit-learn, FastAPI, React, Next.js, PostgreSQL, Git and GitHub" /></p>
+<p><img src="https://skillicons.dev/icons?i=python,opencv,sklearn,js,html,git,github&theme=dark" alt="Python, OpenCV, scikit-learn, JavaScript, HTML, Git and GitHub" /></p>
+
+<sub>Also used in analysis workflows: NumPy · pandas · SciPy · Matplotlib · SQL · openpyxl</sub>
 
 **Engineering focus**
 
