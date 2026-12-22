@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/HarshSinha-Labs/HarshSinha-Labs/main/assets/night-touge-banner.svg" alt="Harsh Sinha Labs — Night Touge banner" width="100%" />
+
+</div>
+
+<div align="center">
+
 # HARSH SINHA
 
 ### THE ART OF LIVING AT THE REDLINE.
