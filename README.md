@@ -1,149 +1,33 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/HarshSinha-Labs/HarshSinha-Labs/main/assets/redline-profile-banner.jpg" alt="Harsh Sinha Labs — The Art of Living at the Redline" width="100%" />
+<img src="https://raw.githubusercontent.com/HarshSinha-Labs/HarshSinha-Labs/main/assets/redline-profile-full.png" alt="Harsh Sinha Labs — The Art of Living at the Redline" width="100%" />
 
 </div>
 
----
+<details>
+<summary>Open clickable project repositories and live dashboards</summary>
 
-<table width="100%">
-<tr>
-<td width="28%"></td>
-<td colspan="3" valign="top">
+The poster above is a static visual. Use these links to open the current public project repositories and dashboards.
 
-<h2>02 / THE GARAGE</h2>
-<sub>Ten public projects. Three engineering bays. Built to investigate, not just decorate a portfolio.</sub>
+### Race engineering
 
-</td>
-</tr>
-<tr>
-<td width="28%" valign="top">
+- [F1 Race Strategy Analysis](https://github.com/HarshSinha-Labs/f1-race-strategy-analysis) · [Dashboard](https://harshsinha-labs.github.io/f1-race-strategy-analysis/dashboard/)
+- [F1 Racing Line Optimizer](https://github.com/HarshSinha-Labs/f1-racing-line-optimizer) · [Dashboard](https://harshsinha-labs.github.io/f1-racing-line-optimizer/)
+- [F1 Corner Telemetry Comparison](https://github.com/HarshSinha-Labs/f1-corner-telemetry-comparison) · [Dashboard](https://harshsinha-labs.github.io/f1-corner-telemetry-comparison/)
+- [F1 Race Replay Dashboard](https://github.com/HarshSinha-Labs/f1-race-replay-dashboard) · [Dashboard](https://harshsinha-labs.github.io/f1-race-replay-dashboard/)
+- [F1 2026 Season Analysis](https://github.com/HarshSinha-Labs/f1-2026-season-analysis) · [Dashboard](https://harshsinha-labs.github.io/f1-2026-season-analysis/)
 
-<h2>01 / DRIVER PROFILE</h2>
+### Automotive systems
 
-I'm Harsh — an engineering-minded developer exploring the intersection of **motorsport, automotive systems, data science, and applied AI**.
+- [Vehicle State Estimation — EKF](https://github.com/HarshSinha-Labs/vehicle-state-estimation-ekf) · [Project site](https://harshsinha-labs.github.io/vehicle-state-estimation-ekf/dashboard/)
+- [Motorsport Video Analysis](https://github.com/HarshSinha-Labs/motorsport-video-analysis) · [Project site](https://harshsinha-labs.github.io/motorsport-video-analysis/dashboard/)
+- [Bearing Vibration Anomaly Detection](https://github.com/HarshSinha-Labs/bearing-vibration-anomaly-detection) · [Project site](https://harshsinha-labs.github.io/bearing-vibration-anomaly-detection/dashboard/)
 
-I build research-driven software: collecting and validating data, modelling systems, testing assumptions, and turning results into tools people can inspect.
+### Computational lab
 
-<blockquote>Fast is good. Controlled is better. Validated is everything.</blockquote>
+- [F1 Podium Prediction Backtest](https://github.com/HarshSinha-Labs/f1-podium-prediction-backtest) · [Dashboard](https://harshsinha-labs.github.io/f1-podium-prediction-backtest/)
+- [F1 Championship What-If Engine](https://github.com/HarshSinha-Labs/f1-championship-what-if-engine) · [Dashboard](https://harshsinha-labs.github.io/f1-championship-what-if-engine/)
 
-</td>
-<td width="24%" valign="top">
+The “AI Trading Assistant” tile and performance figures in the poster are part of the supplied static design image. They aren’t live profile data; that assistant currently has no publicly accessible repository link.
 
-<h3>🏁 RACE ENGINEERING</h3>
-
-**[F1 Race Strategy Analysis](https://github.com/HarshSinha-Labs/f1-race-strategy-analysis)**<br/>
-[↗ Dashboard](https://harshsinha-labs.github.io/f1-race-strategy-analysis/dashboard/)<br/><br/>
-
-**[F1 Racing Line Optimizer](https://github.com/HarshSinha-Labs/f1-racing-line-optimizer)**<br/>
-[↗ Live explorer](https://harshsinha-labs.github.io/f1-racing-line-optimizer/)<br/><br/>
-
-**[F1 Corner Telemetry](https://github.com/HarshSinha-Labs/f1-corner-telemetry-comparison)**<br/>
-[↗ Dashboard](https://harshsinha-labs.github.io/f1-corner-telemetry-comparison/)<br/><br/>
-
-**[F1 Race Replay](https://github.com/HarshSinha-Labs/f1-race-replay-dashboard)**<br/>
-[↗ Dashboard](https://harshsinha-labs.github.io/f1-race-replay-dashboard/)<br/><br/>
-
-**[F1 2026 Season Analysis](https://github.com/HarshSinha-Labs/f1-2026-season-analysis)**<br/>
-[↗ Dashboard](https://harshsinha-labs.github.io/f1-2026-season-analysis/)
-
-</td>
-<td width="24%" valign="top">
-
-<h3>⚙️ AUTOMOTIVE SYSTEMS</h3>
-
-**[Vehicle State Estimation — EKF](https://github.com/HarshSinha-Labs/vehicle-state-estimation-ekf)**<br/>
-[↗ Project site](https://harshsinha-labs.github.io/vehicle-state-estimation-ekf/dashboard/)<br/><br/>
-
-**[Motorsport Video Analysis](https://github.com/HarshSinha-Labs/motorsport-video-analysis)**<br/>
-[↗ Project site](https://harshsinha-labs.github.io/motorsport-video-analysis/dashboard/)<br/><br/>
-
-**[Bearing Vibration Anomaly Detection](https://github.com/HarshSinha-Labs/bearing-vibration-anomaly-detection)**<br/>
-[↗ Project site](https://harshsinha-labs.github.io/bearing-vibration-anomaly-detection/dashboard/)
-
-</td>
-<td width="24%" valign="top">
-
-<h3>🧠 COMPUTATIONAL LAB</h3>
-
-**[F1 Podium Prediction Backtest](https://github.com/HarshSinha-Labs/f1-podium-prediction-backtest)**<br/>
-[↗ Dashboard](https://harshsinha-labs.github.io/f1-podium-prediction-backtest/)<br/><br/>
-
-**[F1 Championship What-If Engine](https://github.com/HarshSinha-Labs/f1-championship-what-if-engine)**<br/>
-[↗ Dashboard](https://harshsinha-labs.github.io/f1-championship-what-if-engine/)
-
-</td>
-</tr>
-</table>
-
----
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-<h2>03 / ENGINEERING SPECS</h2>
-
-**Tools evidenced across the public projects**
-
-<p><img src="https://skillicons.dev/icons?i=python,opencv,sklearn,js,html,git,github&theme=dark" alt="Python, OpenCV, scikit-learn, JavaScript, HTML, Git and GitHub" /></p>
-
-<sub>Also used in analysis workflows: NumPy · pandas · SciPy · Matplotlib · SQL · openpyxl</sub>
-
-**Engineering focus**
-
-- **Data & modelling** — Python, statistical analysis, backtesting and reproducible pipelines.
-- **Motorsport** — race strategy, telemetry comparison, circuit geometry and race replay.
-- **Vehicle systems** — nonlinear state estimation, signal processing and vibration analysis.
-- **Computer vision** — feature tracking, optical flow and camera-motion estimation.
-- **Applications** — interactive dashboards, APIs and data-backed interfaces.
-
-</td>
-<td width="42%" valign="top">
-
-<h2>04 / PERFORMANCE DATA</h2>
-<sub>Live snapshots from GitHub — figures update independently of this README.</sub>
-
-<a href="https://github.com/HarshSinha-Labs"><img src="https://github-readme-stats.vercel.app/api?username=HarshSinha-Labs&show_icons=true&hide_border=true&bg_color=080b11&title_color=ed2939&icon_color=ed2939&text_color=e8e8e8&ring_color=ed2939&include_all_commits=true" width="100%" alt="GitHub profile statistics" /></a>
-
-<a href="https://github.com/HarshSinha-Labs"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshSinha-Labs&layout=compact&hide_border=true&bg_color=080b11&title_color=ed2939&text_color=e8e8e8" width="100%" alt="Most used languages" /></a>
-
-<p align="center"><sub><a href="https://github.com/HarshSinha-Labs?tab=repositories">Full repository list</a> · <a href="https://github.com/HarshSinha-Labs?tab=overview">Contribution activity</a></sub></p>
-
-</td>
-</tr>
-</table>
-
----
-
-<h2>05 / DRIVER'S NOTES</h2>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-- Build to understand, not just to showcase.
-- Treat validation as part of engineering.
-- Make assumptions visible.
-
-</td>
-<td width="50%" valign="top">
-
-- Prefer an honest limitation over an impressive claim.
-- Explore edge cases before trusting the result.
-- Control matters more than raw horsepower.
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-### THE MOUNTAIN DOESN'T CARE ABOUT YOUR HORSEPOWER.
-### IT CARES ABOUT YOUR CONTROL.
-
-**HARSH SINHA LABS** · **THE ART OF LIVING AT THE REDLINE.**
-
-<sub>86 / NIGHT TOUGE / BUILD WITH INTENT. VALIDATE EVERYTHING.</sub>
-
-</div>
+</details>
