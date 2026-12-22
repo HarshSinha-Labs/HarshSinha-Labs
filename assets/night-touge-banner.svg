@@ -1,37 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="430" viewBox="0 0 1600 430">
 <defs>
- <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080b12"/><stop offset=".62" stop-color="#171b25"/><stop offset="1" stop-color="#050608"/></linearGradient>
- <linearGradient id="road" x2="0" y2="1"><stop stop-color="#242832"/><stop offset="1" stop-color="#050608"/></linearGradient>
- <linearGradient id="car" x2="0" y2="1"><stop stop-color="#f3f3ef"/><stop offset="1" stop-color="#858a92"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#05070c"/><stop offset=".58" stop-color="#111722"/><stop offset="1" stop-color="#08090d"/></linearGradient>
+ <linearGradient id="road" x2="0" y2="1"><stop stop-color="#303640"/><stop offset="1" stop-color="#090b10"/></linearGradient>
+ <linearGradient id="body" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#d9dce0"/><stop offset="1" stop-color="#777e87"/></linearGradient>
+ <linearGradient id="window" x2="0" y2="1"><stop stop-color="#33404d"/><stop offset="1" stop-color="#0a1018"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1600" height="520" fill="url(#sky)"/>
-<circle cx="1260" cy="94" r="48" fill="#d9dce0" opacity=".9"/>
-<circle cx="1278" cy="80" r="48" fill="#111722"/>
-<path d="M0 300 130 170 240 270 400 100 560 285 710 130 890 300 1050 150 1200 290 1390 110 1600 290V520H0Z" fill="#10151e"/>
-<path d="M0 345 160 250 280 340 470 200 630 350 800 215 980 350 1150 210 1300 345 1480 210 1600 300V520H0Z" fill="#1b2029"/>
-<path d="M0 390 Q350 330 650 390T1200 370T1600 350V520H0Z" fill="url(#road)"/>
-<path d="M0 430 Q350 365 650 420T1200 400T1600 380" fill="none" stroke="#aeb4bd" stroke-width="3" opacity=".3"/>
-<path d="M0 455 Q360 390 650 445T1200 425T1600 405" fill="none" stroke="#e32636" stroke-width="3" opacity=".8"/>
-<path d="M0 486 400 430 690 466 1030 425 1600 455" fill="none" stroke="#e32636" stroke-width="2" opacity=".35"/>
-<g opacity=".7" stroke="#68717d" stroke-width="3" fill="none"><path d="M870 318h420l110 48"/><path d="M900 318v-38m70 38v-48m80 48v-36m80 36v-44"/></g>
-<!-- original stylized panda coupe silhouette -->
-<g transform="translate(865 260)">
- <path d="M25 112 65 65 150 42 250 38 335 65 390 98 415 112 405 143H18Z" fill="#090b10" stroke="#c8cbd0" stroke-width="4"/>
- <path d="M92 65 158 48 242 48 305 67 330 91H68Z" fill="#1b2733" stroke="#d5d7da" stroke-width="3"/>
- <path d="M168 49v42m78-42 27 42" stroke="#87909a" stroke-width="3"/>
- <path d="M35 108 75 96 105 101 90 116 38 121Z" fill="#e32636" filter="url(#glow)"/>
- <path d="M355 99 396 111 405 124 360 119Z" fill="#e32636" filter="url(#glow)"/>
- <path d="M18 133h392" stroke="#f2f2ee" stroke-width="4"/>
- <circle cx="105" cy="143" r="34" fill="#08090c" stroke="#9da3aa" stroke-width="5"/><circle cx="105" cy="143" r="13" fill="#707782"/>
- <circle cx="333" cy="143" r="34" fill="#08090c" stroke="#9da3aa" stroke-width="5"/><circle cx="333" cy="143" r="13" fill="#707782"/>
- <path d="M52 112h300" stroke="#f5f5f2" stroke-width="2" opacity=".65"/>
+<rect width="1600" height="430" fill="url(#bg)"/>
+<circle cx="1035" cy="75" r="43" fill="#e4e6e9" opacity=".85"/><circle cx="1054" cy="61" r="42" fill="#101621"/>
+<path d="M0 270 105 174 205 250 350 108 480 250 620 145 760 270 900 125 1040 260 1180 145 1320 260 1460 120 1600 255V430H0Z" fill="#0d131d"/>
+<path d="M0 302 160 222 285 292 430 176 560 310 735 196 870 300 1020 186 1150 300 1320 190 1450 298 1600 214V430H0Z" fill="#171e29"/>
+<path d="M0 332Q300 290 560 330T1040 322T1600 300V430H0Z" fill="#202630"/>
+<path d="M0 355Q330 300 630 350T1200 330T1600 325V430H0Z" fill="url(#road)"/>
+<path d="M0 376Q360 314 650 366T1200 346T1600 340" fill="none" stroke="#e52b3b" stroke-width="3" opacity=".9"/>
+<path d="M0 399Q360 340 650 390T1200 368T1600 362" fill="none" stroke="#8b929c" stroke-width="2" opacity=".35"/>
+<ellipse cx="1250" cy="344" rx="270" ry="28" fill="#e32636" opacity=".14" filter="url(#blur)"/>
+<path d="M860 300h650" stroke="#dce0e5" stroke-width="2" opacity=".18"/>
+<g transform="translate(930 170)">
+ <path d="M12 135 47 93 108 76 185 53 310 55 385 85 445 119 460 142 445 168H10Z" fill="#080a0e" stroke="#d5d8dc" stroke-width="4"/>
+ <path d="M93 91 192 63 302 65 363 91 390 116H68Z" fill="url(#window)" stroke="#f2f3f4" stroke-width="3"/>
+ <path d="M190 64v51m110-50 36 51" stroke="#8d98a5" stroke-width="3"/>
+ <path d="M26 128 68 116 105 121 91 139 25 143Z" fill="#ed2939" filter="url(#glow)"/>
+ <path d="M390 116 440 132 449 147 390 142Z" fill="#ed2939" filter="url(#glow)"/>
+ <path d="M16 151h432" stroke="#f5f5f2" stroke-width="4"/>
+ <path d="M56 110h337" stroke="#fff" stroke-width="2" opacity=".45"/>
+ <circle cx="111" cy="168" r="37" fill="#050608" stroke="#9da4ad" stroke-width="5"/><circle cx="111" cy="168" r="15" fill="#707985"/>
+ <circle cx="357" cy="168" r="37" fill="#050608" stroke="#9da4ad" stroke-width="5"/><circle cx="357" cy="168" r="15" fill="#707985"/>
+ <path d="M105 91 123 85m8-3 28-9" stroke="#dfe2e6" stroke-width="3" opacity=".8"/>
 </g>
-<path d="M0 18H1600" stroke="#e32636" stroke-width="5"/>
-<path d="M0 500H1600" stroke="#e32636" stroke-width="3"/>
-<text x="74" y="78" fill="#e32636" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5">HARSH SINHA LABS  //  PROJECT D</text>
-<text x="72" y="190" fill="#f3f3f0" font-family="Arial,sans-serif" font-size="82" font-weight="900" font-style="italic" letter-spacing="2">HARSH SINHA</text>
-<text x="76" y="255" fill="#f3f3f0" font-family="Arial,sans-serif" font-size="36" font-weight="800" font-style="italic">THE ART OF LIVING AT THE <tspan fill="#e32636">REDLINE.</tspan></text>
-<text x="78" y="305" fill="#b8bdc5" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">EXPERIMENTAL BY HABIT.  EXPLORER BY NATURE.  AI BY CHOICE.</text>
-<text x="78" y="468" fill="#f3f3f0" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">MOTORSPORT ENGINEERING  ·  DATA SCIENCE  ·  SOFTWARE DEVELOPMENT</text>
+<path d="M0 16H1600M0 414H1600" stroke="#e32636" stroke-width="4"/>
+<text x="68" y="65" fill="#e32636" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5">HARSH SINHA LABS  //  NIGHT TOUGE</text>
+<text x="64" y="175" fill="#f5f5f2" font-family="Arial,sans-serif" font-size="88" font-weight="900" font-style="italic" letter-spacing="1">HARSH SINHA</text>
+<text x="68" y="235" fill="#f5f5f2" font-family="Arial,sans-serif" font-size="38" font-weight="800" font-style="italic">THE ART OF LIVING AT THE <tspan fill="#ed2939">REDLINE.</tspan></text>
+<text x="70" y="282" fill="#c4c8cf" font-family="Arial,sans-serif" font-size="19" letter-spacing="4">EXPERIMENTAL BY HABIT  ·  EXPLORER BY NATURE  ·  AI BY CHOICE</text>
+<text x="70" y="390" fill="#f1f2f3" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">MOTORSPORT ENGINEERING  ·  AUTOMOTIVE SYSTEMS  ·  DATA SCIENCE  ·  AI</text>
 </svg>
