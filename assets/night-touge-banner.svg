@@ -1,38 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="430" viewBox="0 0 1600 430">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="t d">
+<title id="t">Harsh Sinha Labs — Night Touge</title><desc id="d">Moonlit mountain pass, layered forest ridges, wet road and a white coupe beneath the redline identity.</desc>
 <defs>
- <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#05070c"/><stop offset=".58" stop-color="#111722"/><stop offset="1" stop-color="#08090d"/></linearGradient>
- <linearGradient id="road" x2="0" y2="1"><stop stop-color="#303640"/><stop offset="1" stop-color="#090b10"/></linearGradient>
- <linearGradient id="body" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#d9dce0"/><stop offset="1" stop-color="#777e87"/></linearGradient>
- <linearGradient id="window" x2="0" y2="1"><stop stop-color="#33404d"/><stop offset="1" stop-color="#0a1018"/></linearGradient>
- <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
- <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#05070c"/><stop offset=".62" stop-color="#121a26"/><stop offset="1" stop-color="#242a33"/></linearGradient>
+<linearGradient id="asphalt" x2="0" y2="1"><stop stop-color="#343a43"/><stop offset="1" stop-color="#080a0e"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#637283"/><stop offset="1" stop-color="#0a111a"/></linearGradient>
+<linearGradient id="shade"><stop stop-color="#05070c" stop-opacity=".98"/><stop offset=".54" stop-color="#05070c" stop-opacity=".74"/><stop offset="1" stop-color="#05070c" stop-opacity=".05"/></linearGradient>
+<filter id="mist"><feGaussianBlur stdDeviation="16"/></filter><filter id="redglow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grain" width="75" height="75" patternUnits="userSpaceOnUse"><circle cx="8" cy="13" r="1" fill="#fff" opacity=".1"/><circle cx="48" cy="37" r=".8" fill="#fff" opacity=".08"/></pattern>
 </defs>
-<rect width="1600" height="430" fill="url(#bg)"/>
-<circle cx="1035" cy="75" r="43" fill="#e4e6e9" opacity=".85"/><circle cx="1054" cy="61" r="42" fill="#101621"/>
-<path d="M0 270 105 174 205 250 350 108 480 250 620 145 760 270 900 125 1040 260 1180 145 1320 260 1460 120 1600 255V430H0Z" fill="#0d131d"/>
-<path d="M0 302 160 222 285 292 430 176 560 310 735 196 870 300 1020 186 1150 300 1320 190 1450 298 1600 214V430H0Z" fill="#171e29"/>
-<path d="M0 332Q300 290 560 330T1040 322T1600 300V430H0Z" fill="#202630"/>
-<path d="M0 355Q330 300 630 350T1200 330T1600 325V430H0Z" fill="url(#road)"/>
-<path d="M0 376Q360 314 650 366T1200 346T1600 340" fill="none" stroke="#e52b3b" stroke-width="3" opacity=".9"/>
-<path d="M0 399Q360 340 650 390T1200 368T1600 362" fill="none" stroke="#8b929c" stroke-width="2" opacity=".35"/>
-<ellipse cx="1250" cy="344" rx="270" ry="28" fill="#e32636" opacity=".14" filter="url(#blur)"/>
-<path d="M860 300h650" stroke="#dce0e5" stroke-width="2" opacity=".18"/>
-<g transform="translate(930 170)">
- <path d="M12 135 47 93 108 76 185 53 310 55 385 85 445 119 460 142 445 168H10Z" fill="#080a0e" stroke="#d5d8dc" stroke-width="4"/>
- <path d="M93 91 192 63 302 65 363 91 390 116H68Z" fill="url(#window)" stroke="#f2f3f4" stroke-width="3"/>
- <path d="M190 64v51m110-50 36 51" stroke="#8d98a5" stroke-width="3"/>
- <path d="M26 128 68 116 105 121 91 139 25 143Z" fill="#ed2939" filter="url(#glow)"/>
- <path d="M390 116 440 132 449 147 390 142Z" fill="#ed2939" filter="url(#glow)"/>
- <path d="M16 151h432" stroke="#f5f5f2" stroke-width="4"/>
- <path d="M56 110h337" stroke="#fff" stroke-width="2" opacity=".45"/>
- <circle cx="111" cy="168" r="37" fill="#050608" stroke="#9da4ad" stroke-width="5"/><circle cx="111" cy="168" r="15" fill="#707985"/>
- <circle cx="357" cy="168" r="37" fill="#050608" stroke="#9da4ad" stroke-width="5"/><circle cx="357" cy="168" r="15" fill="#707985"/>
- <path d="M105 91 123 85m8-3 28-9" stroke="#dfe2e6" stroke-width="3" opacity=".8"/>
+<rect width="1600" height="500" fill="url(#sky)"/>
+<circle cx="1150" cy="88" r="55" fill="#d9dde2" opacity=".9"/><circle cx="1173" cy="70" r="52" fill="#111824"/>
+<path d="M0 285 125 185 235 260 365 112 510 270 650 155 790 285 930 125 1085 270 1225 150 1360 275 1490 155 1600 250V500H0Z" fill="#0c121b"/>
+<path d="M0 325 155 235 285 315 435 180 575 330 730 210 880 330 1035 192 1180 330 1345 205 1480 325 1600 235V500H0Z" fill="#171f2a"/>
+<path d="M0 360 180 292 340 350 520 268 710 370 900 278 1090 360 1290 280 1470 360 1600 300V500H0Z" fill="#252c36"/>
+<g fill="#070b11"><path d="m55 345 24-125 22 125m-40-55 18-95 18 95m95 55 28-145 25 145m-45-72 18-105 22 105m100 72 28-140 25 140m-45-70 18-100 22 100m720 70 28-140 25 140m-45-70 18-105 22 105m100 75 28-145 25 145m-45-72 18-105 22 105m110 75 28-145 25 145m-45-70 18-105 22 105"/></g>
+<ellipse cx="910" cy="337" rx="770" ry="55" fill="#c0cad6" opacity=".12" filter="url(#mist)"/>
+<path d="M0 375Q270 318 530 370T1030 356T1600 330V500H0Z" fill="url(#asphalt)"/>
+<path d="M0 402Q300 338 570 394T1100 377T1600 352" fill="none" stroke="#ed2939" stroke-width="4"/>
+<path d="M0 433Q300 368 600 424T1120 407T1600 380" fill="none" stroke="#aeb6c1" stroke-width="2" opacity=".38"/>
+<ellipse cx="1280" cy="398" rx="260" ry="35" fill="#ed2939" opacity=".2" filter="url(#mist)"/>
+<g transform="translate(900 180)">
+<path d="M14 166 48 123 105 105 178 73 315 74 392 104 455 139 472 167 456 195H10Z" fill="#080a0e" stroke="#d8dce0" stroke-width="4"/>
+<path d="M95 119 186 84 306 84 370 113 403 144H66Z" fill="url(#glass)" stroke="#f5f5f2" stroke-width="3"/>
+<path d="M190 85v59m113-59 38 59" stroke="#aeb7c1" stroke-width="3"/>
+<path d="M22 148 67 139 103 145 92 163 20 164Z" fill="#ed2939" filter="url(#redglow)"/><path d="M397 143 450 158 459 173 398 166Z" fill="#ed2939" filter="url(#redglow)"/>
+<path d="M13 178H461" stroke="#f4f4f1" stroke-width="5"/>
+<circle cx="112" cy="194" r="39" fill="#050608" stroke="#9ba3ad" stroke-width="5"/><circle cx="112" cy="194" r="17" fill="#737c88"/>
+<circle cx="363" cy="194" r="39" fill="#050608" stroke="#9ba3ad" stroke-width="5"/><circle cx="363" cy="194" r="17" fill="#737c88"/>
 </g>
-<path d="M0 16H1600M0 414H1600" stroke="#e32636" stroke-width="4"/>
-<text x="68" y="65" fill="#e32636" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5">HARSH SINHA LABS  //  NIGHT TOUGE</text>
-<text x="64" y="175" fill="#f5f5f2" font-family="Arial,sans-serif" font-size="88" font-weight="900" font-style="italic" letter-spacing="1">HARSH SINHA</text>
-<text x="68" y="235" fill="#f5f5f2" font-family="Arial,sans-serif" font-size="38" font-weight="800" font-style="italic">THE ART OF LIVING AT THE <tspan fill="#ed2939">REDLINE.</tspan></text>
-<text x="70" y="282" fill="#c4c8cf" font-family="Arial,sans-serif" font-size="19" letter-spacing="4">EXPERIMENTAL BY HABIT  ·  EXPLORER BY NATURE  ·  AI BY CHOICE</text>
-<text x="70" y="390" fill="#f1f2f3" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">MOTORSPORT ENGINEERING  ·  AUTOMOTIVE SYSTEMS  ·  DATA SCIENCE  ·  AI</text>
-</svg>
+<rect width="1600" height="500" fill="url(#shade)"/><rect width="1600" height="500" fill="url(#grain)"/>
+<path d="M0 12H1600M0 488H1600" stroke="#ed2939" stroke-width="4"/><path d="M64 78h8v294h-8z" fill="#ed2939"/>
+<text x="100" y="86" fill="#ed3343" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="5">HARSH SINHA LABS  //  PROJECT D</text>
+<text x="94" y="205" fill="#f5f5f2" font-family="Arial,sans-serif" font-size="86" font-weight="900" font-style="italic">HARSH SINHA</text>
+<text x="100" y="267" fill="#f4f4f1" font-family="Arial,sans-serif" font-size="39" font-weight="800" font-style="italic">THE ART OF LIVING AT THE <tspan fill="#ed2939">REDLINE.</tspan></text>
+<text x="103" y="315" fill="#c9cdd3" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">EXPERIMENTAL BY HABIT · EXPLORER BY NATURE · AI BY CHOICE.</text>
+<path d="M100 348h480" stroke="#ed2939" stroke-width="3"/>
+<text x="102" y="381" fill="#f2f2ef" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">MOTORSPORT ENGINEERING · DATA SCIENCE · SOFTWARE DEVELOPMENT</text>
+<text x="1510" y="455" text-anchor="end" fill="#f4f4f1" opacity=".75" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">NIGHT TOUGE / 86</text></svg>
