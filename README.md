@@ -1,28 +1,33 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/HarshSinha-Labs/HarshSinha-Labs/main/assets/redline-profile-full.png" alt="Harsh Sinha Labs — full Project D / Initial D inspired profile layout" width="100%" />
-</div>
+<p>
+  <a href="https://github.com/harshsinha-labs">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=harshsinha-labs&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207506528%3Fv%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=harshsinha-labs&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207506528%3Fv%3D4&amp;mode=light" alt="harshsinha-labs — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-## Open the live projects
+<p>
+  <a href="https://github.com/harshsinha-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=harshsinha-labs&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=harshsinha-labs&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@harshsinha-labs" height="32"></picture></a>
+  <a href="https://github.com/HarshSinha-Labs/f1-2026-season-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=harshsinha-labs&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=f1-2026-season-analysis&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=harshsinha-labs&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=f1-2026-season-analysis&amp;mode=light" alt="f1-2026-season-analysis" height="32"></picture></a>
+  <a href="https://github.com/harshsinha-labs?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=harshsinha-labs&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=harshsinha-labs&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-The artwork above is the complete visual profile. These links open the real repositories and demos.
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=harshsinha-labs&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=harshsinha-labs&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-### 🏁 Race engineering
+<p>
+  <a href="https://github.com/HarshSinha-Labs/f1-2026-season-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=harshsinha-labs&amp;skin=blueprint-cad&amp;i=0&amp;r=f1-2026-season-analysis&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=harshsinha-labs&amp;skin=blueprint-cad&amp;i=0&amp;r=f1-2026-season-analysis&amp;mode=light" alt="f1-2026-season-analysis" width="49%"></picture></a>&nbsp;<a href="https://github.com/HarshSinha-Labs/f1-racing-line-optimizer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=harshsinha-labs&amp;skin=blueprint-cad&amp;i=1&amp;r=f1-racing-line-optimizer&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=harshsinha-labs&amp;skin=blueprint-cad&amp;i=1&amp;r=f1-racing-line-optimizer&amp;mode=light" alt="f1-racing-line-optimizer" width="49%"></picture></a>
+</p>
 
-- [F1 Race Strategy Analysis](https://github.com/HarshSinha-Labs/f1-race-strategy-analysis) · [Live dashboard](https://harshsinha-labs.github.io/f1-race-strategy-analysis/dashboard/)
-- [F1 Racing Line Optimizer](https://github.com/HarshSinha-Labs/f1-racing-line-optimizer) · [Live explorer](https://harshsinha-labs.github.io/f1-racing-line-optimizer/)
-- [F1 Corner Telemetry Comparison](https://github.com/HarshSinha-Labs/f1-corner-telemetry-comparison) · [Live dashboard](https://harshsinha-labs.github.io/f1-corner-telemetry-comparison/)
-- [F1 Race Replay Dashboard](https://github.com/HarshSinha-Labs/f1-race-replay-dashboard) · [Live dashboard](https://harshsinha-labs.github.io/f1-race-replay-dashboard/)
-- [F1 2026 Season Analysis](https://github.com/HarshSinha-Labs/f1-2026-season-analysis) · [Live dashboard](https://harshsinha-labs.github.io/f1-2026-season-analysis/)
+<p>
+  <a href="https://github.com/HarshSinha-Labs/f1-race-replay-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=harshsinha-labs&amp;skin=blueprint-cad&amp;i=2&amp;r=f1-race-replay-dashboard&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=harshsinha-labs&amp;skin=blueprint-cad&amp;i=2&amp;r=f1-race-replay-dashboard&amp;mode=light" alt="f1-race-replay-dashboard" width="49%"></picture></a>&nbsp;<a href="https://github.com/HarshSinha-Labs/f1-corner-telemetry-comparison"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=harshsinha-labs&amp;skin=blueprint-cad&amp;i=3&amp;r=f1-corner-telemetry-comparison&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=harshsinha-labs&amp;skin=blueprint-cad&amp;i=3&amp;r=f1-corner-telemetry-comparison&amp;mode=light" alt="f1-corner-telemetry-comparison" width="49%"></picture></a>
+</p>
 
-### ⚙️ Automotive systems
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=harshsinha-labs&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=harshsinha-labs&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-- [Vehicle State Estimation — EKF](https://github.com/HarshSinha-Labs/vehicle-state-estimation-ekf) · [Project site](https://harshsinha-labs.github.io/vehicle-state-estimation-ekf/dashboard/)
-- [Motorsport Video Analysis](https://github.com/HarshSinha-Labs/motorsport-video-analysis) · [Project site](https://harshsinha-labs.github.io/motorsport-video-analysis/dashboard/)
-- [Bearing Vibration Anomaly Detection](https://github.com/HarshSinha-Labs/bearing-vibration-anomaly-detection) · [Project site](https://harshsinha-labs.github.io/bearing-vibration-anomaly-detection/dashboard/)
+<p>
+  <a href="https://github.com/harshsinha-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=harshsinha-labs&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=harshsinha-labs&amp;skin=blueprint-cad&amp;mode=light" alt="harshsinha-labs's contribution space shooter" width="100%"></picture></a>
+</p>
 
-### 🧠 Computational lab
-
-- [F1 Podium Prediction Backtest](https://github.com/HarshSinha-Labs/f1-podium-prediction-backtest) · [Live dashboard](https://harshsinha-labs.github.io/f1-podium-prediction-backtest/)
-- [F1 Championship What-If Engine](https://github.com/HarshSinha-Labs/f1-championship-what-if-engine) · [Live dashboard](https://harshsinha-labs.github.io/f1-championship-what-if-engine/)
-
-The AI Trading Assistant tile and GitHub figures shown in the artwork are static design elements, not live profile data.
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
